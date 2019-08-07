@@ -53,6 +53,7 @@ Finally the job performance footprint:
 * `net_bw_avg`, average interconnect bandwidth in `GB/s`
 * `file_bw_avg`, average parallel file system bandwidth in`GB/s`
 
+The performance foot print as well as the job performance data json files are only available if `has_profile=1`.
 A job can be tagged with a string and tags have a type.
 The table schemas related to tags are:
 ``` sql
