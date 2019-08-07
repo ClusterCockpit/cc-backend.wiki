@@ -17,7 +17,23 @@ CREATE TABLE job ( id INTEGER PRIMARY KEY,
  mem_used_max REAL, flops_any_avg REAL, mem_bw_avg REAL,
  ib_bw_avg REAL, file_bw_avg REAL);
 ```
-The job meta data includes the `job_id` as used in the job scheduler, the `user_id`, a `project_id` (can also be the group if there are no projects), and a `cluster_id`. Next is the date and time information, all datetime info is in UNIX EPOCH TIME format in seconds: `start_time`, `stop_time`, and `duration`. Duration is redundant but was added for simpler queries. Job batch scheduler meta information is `walltime`, the requested walltime, and `job_state`, what is the final state of the job. The final `job_state` may be batch scheduler specific, but common terms are `completed` for a job finishing without error,`failed` for a job finishing with error code , `cancelled` for a job cancelled by the user, `timeout` for a job running into its walltime limit.
+The job meta data includes:
+* `job_id` as used in the job scheduler
+* `user_id`
+* `project_id` (can also be the group if there are no projects)
+* `cluster_id`
+Next is the date and time information, all datetime info is in UNIX EPOCH TIME format in seconds:
+* `start_time`
+* `stop_time`
+* `duration`, this is redundant but was added for simpler queries
+Job batch scheduler meta information is:
+* `walltime`, the requested walltime
+* `job_state`, what is the final state of the job
+The final `job_state` may be batch scheduler specific, but common terms are:
+* `completed` for a job finishing without error
+* `failed` for a job finishing with error code
+* `cancelled` for a job cancelled by the user
+* `timeout` for a job running into its walltime limit.
 
 
 ``` sql
