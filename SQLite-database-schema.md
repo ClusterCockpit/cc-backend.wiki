@@ -24,7 +24,7 @@ The job meta data includes:
 * `project_id` (can also be the group if there are no projects)
 * `cluster_id`
 
-Next is the date and time information, all datetime info is in UNIX EPOCH TIME format in seconds:
+Next is the date and time information, all datetime info is in UNIX EPOCH TIME timestamp in seconds:
 * `start_time`
 * `stop_time`
 * `duration`, this is redundant but was added for simpler queries
