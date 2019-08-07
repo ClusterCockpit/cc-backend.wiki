@@ -39,7 +39,22 @@ The final `job_state` may be batch scheduler specific, but common terms are:
 * `cancelled` for a job cancelled by the user
 * `timeout` for a job running into its walltime limit.
 
+Node information consists of:
+* `num_nodes`
+* `node_list`, comma separated list with node ids. Optional subset of node as processor list in square brackets
 
+`num_nodes` is again redundant but was added for simpler queries. Example for `node_list` with node sharing: `e1011[1-3,4],e1209[5-8]`.
+
+Finally the job performance footprint:
+* `has_profile`, indicates if job performance data is available
+* `mem_used_max`, maximum allocated main memory in `GB`
+* `flops_any_avg`, average flop rate in `GF/s`, double precision flops are scaled to single precision (`flops_any = flops_sp + 2 * flops_dp`)
+* `mem_bw_avg`, average main memory bandwidth in `GB/s`
+* `net_bw_avg`, average interconnect bandwidth in `GB/s`
+* `file_bw_avg`, average parallel file system bandwidth in`GB/s`
+
+A job can be tagged with a string and tags have a type.
+The table schemas related to the tags are:
 ``` sql
 CREATE TABLE tag ( id INTEGER PRIMARY KEY, tag_type TEXT, tag_name TEXT);
 CREATE TABLE jobtag ( job_id INTEGER, tag_id INTEGER, PRIMARY KEY (job_id, tag_id),
