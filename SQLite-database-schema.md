@@ -54,7 +54,7 @@ Finally the job performance footprint:
 * `file_bw_avg`, average parallel file system bandwidth in`GB/s`
 
 A job can be tagged with a string and tags have a type.
-The table schemas related to the tags are:
+The table schemas related to tags are:
 ``` sql
 CREATE TABLE tag ( id INTEGER PRIMARY KEY, tag_type TEXT, tag_name TEXT);
 CREATE TABLE jobtag ( job_id INTEGER, tag_id INTEGER, PRIMARY KEY (job_id, tag_id),
