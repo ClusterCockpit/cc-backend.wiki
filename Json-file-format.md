@@ -12,4 +12,4 @@ The json schema specification is available [here](https://github.com/RRZE-HPC/HP
 
 ## Specification `data.json`
 
-The json schema specification is available [here](https://github.com/RRZE-HPC/HPCJobDatabase/blob/master/json-schema/job-data.schema.json).
+The json schema specification is available [here](https://github.com/RRZE-HPC/HPCJobDatabase/blob/master/json-schema/job-data.schema.json). Metric time series data is stored for a fixed time step. The time step is set per metric. If no value is available for a metric time series data timestamp `null` is entered. 
