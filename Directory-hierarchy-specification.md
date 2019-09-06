@@ -4,5 +4,6 @@ For a 2 layer schema this can be achieved with:
 ``` perl
 $level1 = $jobID/1000;
 $level2 = $jobID%1000;
+$dstPath = sprintf("%s/%s/%d/%03d", $trunk, $destdir, $level1, $level2);
 ```
 
