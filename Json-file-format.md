@@ -8,3 +8,4 @@ The description of the json format specification is available as [[json schema|h
 
 ## Specification `meta.json`
 
+The specification is available [here](https://github.com/RRZE-HPC/HPCJobDatabase/blob/master/json-schema/job-meta.schema.json).
