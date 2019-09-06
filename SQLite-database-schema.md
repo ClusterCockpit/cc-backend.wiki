@@ -15,7 +15,7 @@ CREATE TABLE job ( id INTEGER PRIMARY KEY,
  walltime INTEGER, job_state TEXT,
  num_nodes INTEGER, node_list TEXT, has_profile INTEGER,
  mem_used_max REAL, flops_any_avg REAL, mem_bw_avg REAL,
- ib_bw_avg REAL, file_bw_avg REAL);
+ net_bw_avg REAL, file_bw_avg REAL);
 ```
 
 The job meta data includes:
