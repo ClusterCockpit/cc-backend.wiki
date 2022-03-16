@@ -10,5 +10,5 @@
 
 ## APIs
 
-* [REST API](REST-API]
+* [REST API](REST-API)
 * [GraphQL API](GraphQL-API)
