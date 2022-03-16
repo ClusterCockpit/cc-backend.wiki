@@ -8,4 +8,7 @@
 * [SSL support](SSL-Support)
 * [Setup as systemd service](Systemd-Configuration)
 
+## APIs
 
+* [REST API](REST-API]
+* [GraphQL API](GraphQL-API)
