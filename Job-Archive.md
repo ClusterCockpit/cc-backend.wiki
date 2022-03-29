@@ -4,6 +4,35 @@ The job archive specifies an exchange format for job meta and performance metric
 
 By using an open, portable and simple specification based on files it is possible to exchange job performance data for research and analysis purposes as well as use it as a robust way for archiving job performance data to disk.
 
+# SQLite database schema
+## Introduction
+
+A SQLite 3 database schema is provided to standardize the job meta data information in a portable way. The schema also includes optional columns for job performance statistics (called a job performance footprint).
+The database acts as a front end to filter and select subsets of job IDs, that are the keys to get the full job performance data in the job performance tree hierarchy.
+
+## Database schema
+
+The schema includes 3 tables: the job table, a tag table and a jobtag table representing the MANY-TO-MANY relation between jobs and tags.
+The SQL schema is specified [here](https://github.com/ClusterCockpit/cc-specifications/blob/master/schemas/jobs-sqlite.sql).
+Explanation of the various columns including the JSON datatypes is documented [here](https://github.com/ClusterCockpit/cc-specifications/blob/master/datastructures/job-meta.schema.json).
+
+# Directory hierarchy specification
+
+## Specification
+
+To manage the number of directories within a single directory a tree approach is used splitting the integer job ID. The job id is split in junks of 1000 each. Usually 2 layers of directories is sufficient but the concept can be used for an arbitrary number of layers.
+
+For a 2 layer schema this can be achieved with (code example in Perl):
+``` perl
+$level1 = $jobID/1000;
+$level2 = $jobID%1000;
+$dstPath = sprintf("%s/%s/%d/%03d", $trunk, $destdir, $level1, $level2);
+```
+
+## Example
+
+For the job ID 1034871 the directory path is `./1034/871/`.
+
 # Json file format
 ## Overview
 
