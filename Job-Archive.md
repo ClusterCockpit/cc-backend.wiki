@@ -15,6 +15,10 @@ The job data consists of two files:
 
 The description of the json format specification is available as [[json schema|https://json-schema.org/]] format file. All json schema files are in [this folder](https://github.com/RRZE-HPC/HPCJobDatabase/tree/master/json-schema).
 
+## Specification `cluster.json`
+
+The json schema specification is available [here](https://github.com/ClusterCockpit/cc-specifications/blob/master/datastructures/cluster.schema.json).
+
 ## Specification `meta.json`
 
 The json schema specification is available [here](https://github.com/RRZE-HPC/HPCJobDatabase/blob/master/json-schema/job-meta.schema.json).
