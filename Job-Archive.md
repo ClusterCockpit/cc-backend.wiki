@@ -7,6 +7,8 @@ By using an open, portable and simple specification based on files it is possibl
 # Json file format
 ## Overview
 
+Every cluster must be configured in a `cluster.json` file.
+
 The job data consists of two files:
 * `meta.json`: Contains job meta information and job statistics.
 * `data.json`: Contains complete job data with time series
