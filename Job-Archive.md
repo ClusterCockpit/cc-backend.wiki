@@ -1,4 +1,4 @@
-This is an effort to specify an exchange format for job meta and performance metric data. It consists of two parts:
+The job archive specifies an exchange format for job meta and performance metric data. It consists of two parts:
 * a [[sqlite database schema|SQLite database schema]]  for job meta data and performance statistics
 * a [[json file format|Json file format]] together with a [[directory hierarchy specification|Directory hierarchy specification]]
 
