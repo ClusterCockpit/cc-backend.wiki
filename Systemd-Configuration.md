@@ -1,6 +1,7 @@
 # How to run this as a systemd deamon
 
 The files in this directory assume that you install the Golang version of ClusterCockpit to `/var/clustercockpit`. If you do not like that, you can choose any other location, but make sure to replace all paths that begin with `/var/clustercockpit` in the `clustercockpit.service` file!
+A template for the `clustercockpit.service` is available [here](files/clustercockpit.service), an example cc-backend `config.json` can be downloaded [here](files/config.json).
 
 If you have not installed [yarn](https://yarnpkg.com/getting-started/install) and [go](https://go.dev/doc/install) already, do that (Golang is available in most package managers).
 
